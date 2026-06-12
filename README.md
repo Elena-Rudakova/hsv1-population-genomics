@@ -116,6 +116,9 @@ snakemake --cores 4
 ### Phylogenetic tree
 ![Phylogenetic tree coloured by phenotype](figures/phylogenetic_tree.png)
 
+### SNP haplotype structure
+![SNP heatmap grouped by phenotype](figures/snp_heatmap.png)
+
 ### Population diversity
 ![Nucleotide diversity sliding window](figures/diversity_sliding_window.png)
 ![FST between clinical groups](figures/fst_heatmap.png)
